@@ -1,5 +1,5 @@
 # HTML
-````
+```html
 <html>
     <head>
     </head>
@@ -8,4 +8,4 @@
         <p>Olá Mundo, em inglês</p>
     <body>
 </html>
-````
+```
